@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Services - NovaTech Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .flip-card {
+      perspective: 1000px;
+    }
+    .flip-card-inner {
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-card-front, .flip-card-back {
+      backface-visibility: hidden;
+    }
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen bg-gray-100">
+<nav class="bg-white shadow-sm">
+  <div class="container mx-auto flex flex-wrap items-center justify-center py-4 px-4">
+    <a href="#" class="font-bold text-xl mr-auto">NovaTech</a>
+    <ul class="flex flex-col md:flex-row md:gap-6 text-gray-800 mt-4 md:mt-0">
+      <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+      <li><a href="services.html" class="text-blue-600 font-semibold">Services</a></li>
+      <li><a href="OurTeam.html" class="hover:text-blue-600">Team</a></li>
+      <li><a href="Album.html" class="hover:text-blue-600">Album</a></li>
+      <li><a href="faq.html" class="hover:text-blue-600">FAQ</a></li>
+      <li><a href="contact.html" class="hover:text-blue-600">Contact Us</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Header Section -->
+<section class="py-12 text-center bg-gray-200">
+  <div class="container mx-auto">
+    <h1 class="text-4xl font-bold mb-4">Our Services</h1>
+    <p class="text-gray-700 text-lg mb-6">
+      We offer a wide range of digital solutions to meet your business needs.
+    </p>
+    <div class="bg-blue-500 text-white p-4 rounded w-3/4 mx-auto">
+      Our team of experts is dedicated to delivering high-quality services
+      that drive results and help your business thrive in the digital landscape.
+    </div>
+  </div>
+</section>
+<section class="py-12">
+  <div class="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 px-4">
+
+    <!-- Web Development -->
+    <a href="WebDevelopment.html" class="flip-card block">
+      <div class="flip-card-inner shadow-lg rounded-lg">
+        <div class="flip-card-front">
+          <img src="img/webDev.png" alt="Web Development" class="w-full h-64 object-cover rounded-lg">
+        </div>
+        <div class="flip-card-back bg-blue-600 text-white flex flex-col items-center justify-center rounded-lg h-64 p-4 text-center">
+          <h5 class="font-bold text-lg mb-2">Web Development</h5>
+          <p>Modern, fast, and user-friendly web solutions.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Mobile App -->
+    <a href="MobileApp.html" class="flip-card block">
+      <div class="flip-card-inner shadow-lg rounded-lg">
+        <div class="flip-card-front">
+          <img src="img/mobileapp.jpg" alt="Mobile App Development" class="w-full h-64 object-cover rounded-lg">
+        </div>
+        <div class="flip-card-back bg-blue-600 text-white flex flex-col items-center justify-center rounded-lg h-64 p-4 text-center">
+          <h5 class="font-bold text-lg mb-2">Mobile App Development</h5>
+          <p>Creating fast, scalable, and user-friendly mobile applications.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- IT Consulting -->
+    <a href="ITConsulting.html" class="flip-card block">
+      <div class="flip-card-inner shadow-lg rounded-lg">
+        <div class="flip-card-front">
+          <img src="img/itconsulting.webp" alt="IT Consulting" class="w-full h-64 object-cover rounded-lg">
+        </div>
+        <div class="flip-card-back bg-blue-600 text-white flex flex-col items-center justify-center rounded-lg h-64 p-4 text-center">
+          <h5 class="font-bold text-lg mb-2">IT Consulting</h5>
+          <p>Providing smart technology solutions to improve business performance.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- UI/UX -->
+    <a href="UIUXDesign.html" class="flip-card block">
+      <div class="flip-card-inner shadow-lg rounded-lg">
+        <div class="flip-card-front">
+          <img src="img/uiux.jpg" alt="UI/UX Design" class="w-full h-64 object-cover rounded-lg">
+        </div>
+        <div class="flip-card-back bg-blue-600 text-white flex flex-col items-center justify-center rounded-lg h-64 p-4 text-center">
+          <h5 class="font-bold text-lg mb-2">UI/UX Design</h5>
+          <p>Designing intuitive and engaging digital user experiences.</p>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+<footer class="bg-gray-300 py-6 text-center">
+  <div class="container mx-auto flex flex-wrap justify-center gap-6 text-gray-700">
+    <a href="contact.html" class="hover:text-gray-900">Contact Us</a>
+    <a href="about.html" class="hover:text-gray-900">About Us</a>
+    <a href="Privacy Policy.html" class="hover:text-gray-900">Privacy Policy</a>
+    <a href="Return Policy.html" class="hover:text-gray-900">Return Policy</a>
+  </div>
+</footer>
+
+</body>
+</html>

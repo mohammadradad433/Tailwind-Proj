@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Album - NovaTech Solutions</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gallery-img {
+            @apply h-72 object-cover transition-transform duration-300 cursor-pointer;
+        }
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+<nav class="fixed top-0 w-full bg-white shadow-sm z-50">
+    <div class="container mx-auto flex flex-wrap items-center justify-center py-4 px-4">
+        <a href="#" class="font-bold text-xl mr-auto">NovaTech</a>
+        <ul class="flex flex-col md:flex-row md:gap-6 text-gray-800 mt-4 md:mt-0">
+            <li><a href="index.html" class="hover:text-blue-600">Home</a></li>
+            <li><a href="services.html" class="hover:text-blue-600">Services</a></li>
+            <li><a href="OurTeam.html" class="hover:text-blue-600">Team</a></li>
+            <li><a href="Album.html" class="text-blue-600 font-semibold">Album</a></li>
+            <li><a href="faq.html" class="hover:text-blue-600">FAQ</a></li>
+            <li><a href="contact.html" class="hover:text-blue-600">Contact Us</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="text-center mt-20 pt-10 py-10 bg-gray-100">
+    <div class="container mx-auto">
+        <h1 class="text-3xl md:text-4xl font-bold mb-3">Our Album</h1>
+        <p class="text-lg text-gray-700">Explore our collection of projects, events, and team moments.</p>
+    </div>
+</section>
+
+<section class="py-10 px-4">
+    <div class="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="overflow-hidden rounded-lg shadow-sm bg-white">
+            <img src="img/1-books.png" alt="Gallery Image" class="gallery-img">
+        </div>
+
+        <div class="overflow-hidden rounded-lg shadow-sm bg-white">
+            <img src="img/img2.webp" alt="Gallery Image" class="gallery-img">
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
